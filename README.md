@@ -136,7 +136,7 @@ Low_Bandwidth_AI_Learning_Assistant/
 
 ## Performance
 
-* Response Time: ~20–30 seconds (depending on model load and output size)
+* Response Time: ~2–3 seconds (depending on model load and output size)
 * Reduced token usage via prompt compression
 * Stable and consistent outputs
 
