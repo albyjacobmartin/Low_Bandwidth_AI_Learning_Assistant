@@ -1,7 +1,5 @@
 # Low-Bandwidth AI Learning Assistant
 
-**Live Demo:** https://lbaila.streamlit.app/
-
 ## Overview
 
 The **Low-Bandwidth AI Learning Assistant** is a lightweight AI system designed to improve accessibility in low-resource environments.
